@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BlockCraft Web</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235ead47' d='M4 4h24v10H4z'/%3E%3Cpath fill='%238d6240' d='M4 14h24v14H4z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" aria-label="BlockCraft Web">
+      <canvas id="game" aria-label="3D voxel world"></canvas>
+
+      <div class="hud top-left" aria-live="polite">
+        <div id="stats" class="stats">Loading world...</div>
+      </div>
+
+      <div class="crosshair" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </div>
+
+      <div id="hotbar" class="hotbar" role="toolbar" aria-label="Block palette"></div>
+
+      <div id="mobileControls" class="mobile-controls" aria-label="Touch controls">
+        <div id="joystick" class="joystick" aria-label="Move">
+          <div id="joystickKnob" class="joystick-knob"></div>
+        </div>
+        <div class="touch-actions">
+          <button id="jumpButton" class="touch-button" type="button" title="Jump" aria-label="Jump">^</button>
+          <button id="breakButton" class="touch-button" type="button" title="Break" aria-label="Break">-</button>
+          <button id="placeButton" class="touch-button" type="button" title="Place" aria-label="Place">+</button>
+        </div>
+      </div>
+
+      <div id="overlay" class="overlay">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <h1>BlockCraft Web</h1>
+        </div>
+        <button id="startButton" class="start-button" type="button">Play</button>
+      </div>
+    </main>
+
+    <script type="module" src="./game.js"></script>
+  </body>
+</html>
